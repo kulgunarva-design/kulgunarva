@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Новости | Kulgu Narva</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="community.css">
+    <link rel="stylesheet" href="coop-events.css">
+    <meta name="description" content="Новости Кулгу и инструкция по отправке показаний электросчётчика через личный кабинет.">
+    <link rel="canonical" href="https://kulgunarva.ee/news.html">
+    <script src="coop-events-data.js" defer></script>
+    <script src="coop-events.js" defer></script>
+    <script src="water-guide.js" defer></script>
+    <script src="cabinet-link.js" defer></script>
+    <script src="news.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <a href="tel:+37255606683"><i class="fas fa-phone"></i> +372 5560 6683</a>
+                <a href="mailto:kulgunarva@gmail.com"><i class="fas fa-envelope"></i> kulgunarva@gmail.com</a>
+            </div>
+            <div class="top-bar-right">
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/groups/2171012990297411" target="_blank" rel="noopener noreferrer" aria-label="Facebook — Kulgu"><i class="fab fa-facebook"></i></a>
+                    
+                    
+                </div>
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="ru">РУ</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="et">ET</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">⛵</div>
+                <div class="logo-text">Kulgu<span> paadigaraazid</span></div>
+            </a>
+            <nav>
+                <a href="index.html" data-key="nav_home">Главная</a>
+                <a href="news.html" class="active" aria-current="page" data-news="section">Новости</a>
+                <a href="index.html#community" data-key="nav_about">О нас</a>
+                <a href="https://narvavenice.ee/" target="_blank" rel="noopener noreferrer" data-coop="navVenice">Нарвская Венеция ↗</a>
+                <a href="events.html" data-coop="navEvents">Мероприятия</a>
+                <a href="water.html" data-water="nav">Выход на воду</a>
+                <a href="board.html" data-key="nav_board">Доска объявлений</a>
+                <a href="gallery.html" data-key="nav_gallery">Галерея</a>
+                <a href="contacts.html" data-key="nav_contacts">Контакты</a><a href="cabinet.html" data-cabinet-link style="color:#087f7b;font-weight:700">Личный кабинет</a></nav>
+        </div>
+    </header>
+
+<main class="container" style="padding-block: 40px 64px;">
+    <h1 data-news="section">Новости</h1>
+    <article id="cabinet-news" class="community-card" style="max-width: 760px; margin-top: 20px; padding: clamp(20px, 4vw, 36px);">
+        <h2 data-news="headline">Личный кабинет Кулгу открыт</h2>
+        <p data-news="intro">Теперь владельцы гаражей могут передавать показания электросчётчика с телефона или компьютера и смотреть историю отправок.</p>
+        <p style="margin-block: 20px;"><a class="btn" href="https://kabinet.kulgunarva.ee/" data-news="open">Открыть личный кабинет</a></p>
+        <h3 data-news="instructions">Как отправить показания</h3>
+        <ol style="margin: 12px 0 24px; padding-inline-start: 24px;">
+            <li style="margin-bottom: 10px;" data-news="login">Откройте личный кабинет, введите электронную почту и запросите одноразовый код. Введите код из письма. Если письмо не пришло, проверьте папку «Спам».</li>
+            <li style="margin-bottom: 10px;" data-news="bind">При первом входе укажите своё имя, номер гаража и причала. Дождитесь, пока администратор подтвердит привязку.</li>
+            <li style="margin-bottom: 10px;" data-news="reading">Выберите гараж и введите текущее показание счётчика в кВт·ч целиком. Например, если на счётчике 1234,5, введите 1234,5. Бухгалтер рассчитает расход по предыдущим показаниям.</li>
+            <li style="margin-bottom: 10px;" data-news="submit">Проверьте гараж, причал и показание, затем подтвердите отправку. Запись появится в истории.</li>
+        </ol>
+        <h3 data-news="correction">Если ошиблись</h3>
+        <p data-news="correctionDetails">В истории нажмите «Запросить исправление» у последнего показания по нужному гаражу и причалу. Укажите верное значение и причину. После одобрения бухгалтер получит уведомление. Если счётчик заменили, сообщите об этом администратору перед подачей нового показания.</p>
+        <p style="margin-top: 16px;"><a href="contacts.html" data-news="contact">Связаться с товариществом</a></p>
+    </article>
+</main>
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>HÜ Kulgupaadigaraazid</h4>
+                    <p style="font-size:14px; color:#A0C4D8;">Место для тех, кто любит воду и лодки.</p>
+                </div>
+                <div>
+                    <h4 data-key="footer_nav">Навигация</h4>
+                    <a href="index.html" data-key="nav_home">Главная</a>
+                    <a href="index.html#community" data-key="nav_about">О нас</a>
+                    <a href="gallery.html" data-key="nav_gallery">Галерея</a>
+                    
+                </div>
+                <div>
+                    <h4 data-key="footer_association">Рыболовный клуб</h4>
+                    <a href="contacts.html" data-key="nav_contacts">Контакты</a>
+                </div>
+                <div>
+                    <h4 data-key="footer_contact">Контакты</h4>
+                    <a href="tel:+37255606683"><i class="fas fa-phone"></i> +372 5560 6683</a>
+                    <a href="mailto:kulgunarva@gmail.com"><i class="fas fa-envelope"></i> kulgunarva@gmail.com</a>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Kulgusadama%20tee%203%2C%20Narva"><i class="fas fa-map-pin"></i> Kulgusadama tee 3, Narva, Estonia</a>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2026 HÜ Kulgupaadigaraazid — <span data-key="footer_tagline">место для тех, кто любит воду</span> - <a href="https://www.facebook.com/alex.kruusi" data-key="footer_design" style="display:inline;padding:0;font-size:inherit;text-decoration:underline;text-underline-offset:3px">дизайн Aleksandr</a>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
