@@ -13,7 +13,7 @@
         "correctionDetails": "В истории нажмите «Запросить исправление» у последнего показания по нужному гаражу и причалу. Укажите верное значение и причину. После одобрения бухгалтер получит уведомление. Если счётчик заменили, сообщите об этом администратору перед подачей нового показания.",
         "open": "Открыть личный кабинет",
         "contact": "Связаться с товариществом",
-            "readGuide": "Как пользоваться личным кабинетом"
+            "readGuide": "Подробнее"
     },
     "et": {
         "section": "Uudised",
@@ -28,7 +28,7 @@
         "correctionDetails": "Valige ajaloos vastava garaaži ja kai viimase näidu juures „Taotle parandust“. Sisestage õige näit ja paranduse põhjus. Pärast kinnitamist saab raamatupidaja teate. Kui arvesti on välja vahetatud, teavitage enne uue näidu esitamist administraatorit.",
         "open": "Ava iseteenindus",
         "contact": "Võta ühistuga ühendust",
-            "readGuide": "Kuidas iseteenindust kasutada"
+            "readGuide": "Loe lähemalt"
     },
     "en": {
         "section": "News",
@@ -43,7 +43,7 @@
         "correctionDetails": "In your history, request a correction for the latest reading for that garage and pier. Enter the correct value and the reason. The accountant will be notified after approval. If your meter has been replaced, contact the administrator before submitting a new reading.",
         "open": "Open the resident portal",
         "contact": "Contact the association",
-            "readGuide": "How to use the resident portal"
+            "readGuide": "Read more"
     }
 };
 

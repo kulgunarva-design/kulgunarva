@@ -59,7 +59,22 @@
         <article class="community-card">
             <h3 data-news="headline">Личный кабинет Кулгу открыт</h3>
             <p data-news="intro">Теперь владельцы гаражей могут передавать показания электросчётчика с телефона или компьютера и смотреть историю отправок.</p>
-            <a href="news.html" data-news="readGuide">Как пользоваться личным кабинетом</a>
+            <details style="margin-top: 16px;">
+                <summary style="cursor: pointer; font-weight: 600; color: #0b706a;" data-news="readGuide">Подробнее</summary>
+                <div style="margin-top: 16px; max-width: 760px;">
+                    <p style="margin-block: 20px;"><a class="btn" href="https://kabinet.kulgunarva.ee/" data-news="open">Открыть личный кабинет</a></p>
+                    <h4 data-news="instructions">Как отправить показания</h4>
+                    <ol style="margin: 12px 0 24px; padding-inline-start: 24px;">
+                        <li style="margin-bottom: 10px;" data-news="login">Откройте личный кабинет, введите электронную почту и запросите одноразовый код. Введите код из письма. Если письмо не пришло, проверьте папку «Спам».</li>
+                        <li style="margin-bottom: 10px;" data-news="bind">При первом входе укажите своё имя, номер гаража и причала. Дождитесь, пока администратор подтвердит привязку.</li>
+                        <li style="margin-bottom: 10px;" data-news="reading">Выберите гараж и введите текущее показание счётчика в кВт·ч целиком. Например, если на счётчике 1234,5, введите 1234,5. Бухгалтер рассчитает расход по предыдущим показаниям.</li>
+                        <li style="margin-bottom: 10px;" data-news="submit">Проверьте гараж, причал и показание, затем подтвердите отправку. Запись появится в истории.</li>
+                    </ol>
+                    <h4 data-news="correction">Если ошиблись</h4>
+                    <p data-news="correctionDetails">В истории нажмите «Запросить исправление» у последнего показания по нужному гаражу и причалу. Укажите верное значение и причину. После одобрения бухгалтер получит уведомление. Если счётчик заменили, сообщите об этом администратору перед подачей нового показания.</p>
+                    <p style="margin-top: 16px;"><a href="contacts.html" data-news="contact">Связаться с товариществом</a></p>
+                </div>
+            </details>
         </article>
     </div>
 </section>
